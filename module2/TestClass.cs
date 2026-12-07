@@ -8,5 +8,6 @@ namespace module2
 {
     internal class TestClass
     {
+        public int newVal;
     }
 }
